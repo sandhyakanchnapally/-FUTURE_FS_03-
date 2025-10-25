@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NOVA | AI Rebrand of Nike</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; font-family:"Poppins", sans-serif;}
+  html { scroll-behavior: smooth; }
+  body { background: radial-gradient(circle at top left, #001219, #001f2a, #012b3e); color: #fff; overflow-x: hidden; }
+
+  header { display: flex; justify-content: space-between; align-items: center; padding: 1rem 4rem; background: rgba(255,255,255,0.05); backdrop-filter: blur(10px); border-bottom:1px solid rgba(255,255,255,0.1); position: fixed; top:0; width:100%; z-index:10;}
+  .logo { font-size:1.8rem; font-weight:700; letter-spacing:1px; color:#00e0ff; display:flex; align-items:center; }
+  .logo img { height:35px; margin-right:10px; }
+  nav a { text-decoration:none; color:#fff; margin:0 1rem; font-weight:500; position:relative; transition:0.3s; }
+  nav a::after { content:""; position:absolute; width:0%; height:2px; background:#00e0ff; left:0; bottom:-5px; transition:0.3s; }
+  nav a:hover::after { width:100%; }
+  nav a:hover { color:#00e0ff; }
+
+  section { padding:6rem 2rem 4rem; min-height:100vh; display:flex; flex-direction:column; align-items:center; justify-content:center; }
+  .hero { text-align:center; }
+  .hero img { width:180px; margin-bottom:1.5rem; filter:drop-shadow(0 0 12px #00e0ff);}
+  .hero h1 { font-size:3rem; color:#00e0ff; margin-bottom:1rem; text-shadow:0 0 10px rgba(0,224,255,0.5);}
+  .hero p { font-size:1.1rem; color:#cfd8dc; max-width:720px; margin:auto; line-height:1.7; }
+  .cta-btn { margin-top:2rem; padding:0.9rem 2.5rem; font-size:1.1rem; background:linear-gradient(90deg,#00e0ff,#00ffa3); border:none; border-radius:50px; color:#000; cursor:pointer; font-weight:600; transition:all 0.3s ease;}
+  .cta-btn:hover { transform:scale(1.05); box-shadow:0 0 15px #00e0ff; }
+
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:2rem; width:100%; max-width:1200px; margin-top:2rem; }
+  .card { background: rgba(255,255,255,0.08); border-radius:20px; padding:1.5rem; text-align:center; transition:all 0.3s ease; cursor:pointer; backdrop-filter:blur(5px); }
+  .card:hover { transform:translateY(-10px); background:rgba(255,255,255,0.15); box-shadow:0 0 15px #00e0ff50;}
+  .card img { width:100%; border-radius:15px; margin-bottom:1rem; }
+  .card h3 { color:#00e0ff; margin-bottom:0.5rem; }
+  .card p { color:#cfd8dc; font-size:0.9rem; }
+S
+  .about { max-width:800px; text-align:center; }
+  .about h2 { color:#00e0ff; margin-bottom:1rem; font-size:2.5rem; }
+  .about p { margin-bottom:1rem; color:#cfd8dc; line-height:1.6; }
+
+  .contact-form { display:flex; flex-direction:column; max-width:500px; width:100%; gap:1rem; }
+  .contact-form input, .contact-form textarea { padding:0.8rem; border-radius:10px; border:none; outline:none; }
+  .contact-form button { padding:0.9rem 2rem; border-radius:50px; border:none; background:#00e0ff; color:#000; font-weight:600; cursor:pointer; transition:0.3s;}
+  .contact-form button:hover { transform:scale(1.05); box-shadow:0 0 15px #00e0ff;}
+
+  footer { text-align:center; padding:1.5rem; background: rgba(255,255,255,0.05); font-size:0.9rem; letter-spacing:0.5px; }
+
+  @media(max-width:768px){
+    header { padding:1rem 2rem; }
+    .hero h1 { font-size:2.2rem; }
+    .cta-btn { padding:0.7rem 2rem; font-size:1rem; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/a/a6/Nike_Logo.svg" alt="logo">
+    NOVA
+  </div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#shop">Shop</a>
+    <a href="#designs">AI Designs</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+<section class="hero" id="home">
+  <img src="https://cdn-icons-png.flaticon.com/512/5968/5968667.png" alt="nova-ai">
+  <h1>Reimagining Sportswear with AI</h1>
+  <p>Welcome to NOVA — the rebranded face of Nike, powered by sustainability, AI innovation, and next-gen design.</p>
+  <button class="cta-btn" onclick="document.querySelector('#shop').scrollIntoView({behavior:'smooth'})">Explore Collection</button>
+</section>
+
+<!-- SHOP GRID -->
+<section id="shop">
+  <h2 style="color:#00e0ff; margin-bottom:2rem;">Shop AI-Designed Gear</h2>
+  <div class="grid">
+    <div class="card">
+      <img src="sneaker.jpeg" alt="sneaker" width="200" height="200">
+      <h3>AI Snesneaker.jpeg
+      <p>Adaptive footwear powered by AI design for perfect comfort and style.</p>
+    </div>
+    <div class="card">
+      <img src="hoodie.jpeg" alt="tshirt" width="200" height="200">
+      <h3>Smart Hoodie</h3>
+      <p>AI-tailored hoodies for performance, fit, and sustainability.</p>
+    </div>
+    <div class="card">
+      <img src="dynamicjacket.jpeg" alt="jacket" width="200" height="200">
+      <h3>Dynamic Jackets</h3>
+      <p>Weather-adaptive jackets designed using AI insights and smart fabrics.</p>
+    </div>
+    <div class="card">
+      <img src="aigearset.jpeg" alt="gear" width="200" height="200">
+      <h3>AI Gear Set</h3>
+      <p>Smart sports accessories integrated with AI performance tracking.</p>
+    </div>
+  </div>
+</section>
+
+<!-- AI DESIGNS -->
+<section id="designs">
+  <h2 style="color:#00e0ff; margin-bottom:2rem;">AI Concept Designs</h2>
+  <div class="grid">
+    <div class="card">
+      <img src="conceptsneaker.jpeg" alt="ai render1" width="200" height="200">
+      <h3>Concept Sneaker</h3>
+      <p>Next-gen sneaker designed with AI vision for futuristic style.</p>
+    </div>
+    <div class="card">
+      <img src="aihoodie2.jpeg" alt="ai render2" width="200" height="200">
+      <h3>AI Hoodie</h3>
+      <p>Futuristic hoodie concepts optimized with AI design algorithms.</p>
+    </div>
+    <div class="card">
+      <img src="smartjacket2.jpeg" alt="ai render3" width="200" height="200">
+      <h3>Smart Jacket</h3>
+      <p>AI-powered adaptive jacket for optimal thermal comfort and style.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+
+<section id="about" class="about" >
+  <h2>About NOVA</h2>
+  <p>Our mission is to fuse AI technology with sportswear, creating apparel that adapts to your body, your environment, and your lifestyle.</p>
+  <p>We are a team of designers, engineers, and AI specialists working together to bring futuristic fashion to athletes worldwide.</p>
+  <p>At NOVA, we combine sustainability, innovation, and smart design to lead the next evolution of performance gear.</p>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <h2 style="color:#00e0ff; margin-bottom:2rem;">Contact Us</h2>
+  <form class="contact-form" onsubmit="alert('Thank you for contacting NOVA!'); return false;">
+    <input type="text" placeholder="Your Name" required>
+    <input type="email" placeholder="Email Address" required>
+    <textarea placeholder="Your Message" rows="5" required></textarea>
+    <button type="submit">Send Message</button>
+  </form>
+</section>
+
+<footer>
+  © 2025 NOVA | AI x Nike Rebrand | Built with 💠 HTML + CSS + Modern UI/UX
+</footer>
+
+</body>
+</html>
